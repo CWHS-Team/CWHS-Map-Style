@@ -1,0 +1,1 @@
+# CWHS-Map-Style
